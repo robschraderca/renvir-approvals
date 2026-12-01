@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T20:27:48+00:00",
+ "generated_at": "2026-12-01T20:56:55+00:00",
  "pieces": [
   {
    "id": "renvir_W14_reel_dean_routine_v12_9x16",
@@ -20,6 +20,29 @@
    "sent_to": null,
    "sent_date": null,
    "notes": "Dean routine v12, 5 s tail; Alex liked it; organic IG and FB Dec 1",
+   "approvals": [],
+   "posts": [],
+   "drafts": []
+  },
+  {
+   "id": "renvir_W14_reel_dean_routine_v13_9x16",
+   "week": "W14",
+   "type": "reel",
+   "subject": "dean_routine",
+   "file": "renvir_W14_reel_dean_routine_v13_9x16.mp4",
+   "public_url": "https://robschraderca.github.io/renvir-approvals/media/renvir_W14_reel_dean_routine_v13_9x16.mp4",
+   "thumb_url": null,
+   "real_or_ai": "ai",
+   "ai_people": true,
+   "aspect": "9x16",
+   "lane": "organic",
+   "look": null,
+   "concept": null,
+   "status": "approved",
+   "created": "2026-12-01",
+   "sent_to": null,
+   "sent_date": null,
+   "notes": "Dean routine v13, Alpha Detox close up (one drop) replaces the pour; reposted Dec 1",
    "approvals": [],
    "posts": [],
    "drafts": []
@@ -55858,9 +55881,9 @@
   ]
  },
  "summary": {
-  "pieces": 171,
+  "pieces": 172,
   "by_status": {
-   "approved": 23,
+   "approved": 24,
    "review": 48,
    "draft": 91,
    "rejected": 1,
