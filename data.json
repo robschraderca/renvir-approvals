@@ -1,6 +1,29 @@
 {
- "generated_at": "2026-12-01T17:26:38+00:00",
+ "generated_at": "2026-12-01T17:50:20+00:00",
  "pieces": [
+  {
+   "id": "renvir_W14_reel_dean_routine_v12_9x16",
+   "week": "W14",
+   "type": "reel",
+   "subject": "dean_routine",
+   "file": "renvir_W14_reel_dean_routine_v12_9x16.mp4",
+   "public_url": "https://robschraderca.github.io/renvir-approvals/media/renvir_W14_reel_dean_routine_v12_9x16.mp4",
+   "thumb_url": null,
+   "real_or_ai": "ai",
+   "ai_people": true,
+   "aspect": "9x16",
+   "lane": "organic",
+   "look": null,
+   "concept": null,
+   "status": "approved",
+   "created": "2026-12-01",
+   "sent_to": null,
+   "sent_date": null,
+   "notes": "Dean routine v12, 5 s tail; Alex liked it; organic IG and FB Dec 1",
+   "approvals": [],
+   "posts": [],
+   "drafts": []
+  },
   {
    "id": "renvir_W14_reel_routine_swirl_v10_9x16",
    "week": "W14",
@@ -55743,9 +55766,9 @@
   ]
  },
  "summary": {
-  "pieces": 170,
+  "pieces": 171,
   "by_status": {
-   "approved": 22,
+   "approved": 23,
    "review": 48,
    "draft": 91,
    "rejected": 1,
