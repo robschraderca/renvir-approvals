@@ -1,6 +1,29 @@
 {
- "generated_at": "2026-12-01T14:25:19+00:00",
+ "generated_at": "2026-12-01T16:54:56+00:00",
  "pieces": [
+  {
+   "id": "renvir_W14_reel_routine_swirl_v10_9x16",
+   "week": "W14",
+   "type": "reel",
+   "subject": "routine_swirl",
+   "file": "renvir_W14_reel_routine_swirl_v10_9x16.mp4",
+   "public_url": "https://robschraderca.github.io/renvir-approvals/media/renvir_W14_reel_routine_swirl_v10_9x16.mp4",
+   "thumb_url": null,
+   "real_or_ai": "ai",
+   "ai_people": false,
+   "aspect": "9x16",
+   "lane": "organic",
+   "look": null,
+   "concept": null,
+   "status": "approved",
+   "created": "2026-12-01",
+   "sent_to": null,
+   "sent_date": null,
+   "notes": "Swirl routine v10, Rob's voice clone, Mi Casa, organic Dec 1",
+   "approvals": [],
+   "posts": [],
+   "drafts": []
+  },
   {
    "id": "renvir_W13_static_she_notices_babe_4x5",
    "week": "W13",
@@ -55628,9 +55651,9 @@
   ]
  },
  "summary": {
-  "pieces": 169,
+  "pieces": 170,
   "by_status": {
-   "approved": 21,
+   "approved": 22,
    "review": 48,
    "draft": 91,
    "rejected": 1,
@@ -55650,7 +55673,8 @@
    "W10",
    "W11",
    "W12",
-   "W13"
+   "W13",
+   "W14"
   ]
  }
 }
