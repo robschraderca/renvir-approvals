@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T00:26:34+00:00",
+ "generated_at": "2026-12-08T03:27:50+00:00",
  "pieces": [
   {
    "id": "renvir_W14_reel_dean_routine_v12_9x16",
@@ -2721,7 +2721,7 @@
      "published_at": "2026-09-23T10:54:37-05:00",
      "media_type": "REELS",
      "latest": {
-      "at": "2026-12-07T19:26:02.068280-05:00",
+      "at": "2026-12-07T22:27:15.400542-05:00",
       "reach": 68,
       "views": 100,
       "likes": 6,
@@ -9872,6 +9872,18 @@
        "follows": null,
        "profile_visits": null,
        "link_clicks": null
+      },
+      {
+       "at": "2026-12-07T22:27:15.400542-05:00",
+       "reach": 68,
+       "views": 100,
+       "likes": 6,
+       "comments": 0,
+       "saves": 0,
+       "shares": 0,
+       "follows": null,
+       "profile_visits": null,
+       "link_clicks": null
       }
      ]
     }
@@ -9929,7 +9941,7 @@
      "published_at": "2026-09-23T20:49:14-05:00",
      "media_type": "REELS",
      "latest": {
-      "at": "2026-12-07T19:26:00.610587-05:00",
+      "at": "2026-12-07T22:27:19.500921-05:00",
       "reach": 248,
       "views": 368,
       "likes": 20,
@@ -17032,6 +17044,18 @@
        "follows": null,
        "profile_visits": null,
        "link_clicks": null
+      },
+      {
+       "at": "2026-12-07T22:27:19.500921-05:00",
+       "reach": 248,
+       "views": 368,
+       "likes": 20,
+       "comments": 1,
+       "saves": 0,
+       "shares": 0,
+       "follows": null,
+       "profile_visits": null,
+       "link_clicks": null
       }
      ]
     }
@@ -17143,7 +17167,7 @@
      "published_at": "2026-09-22T19:02:01-05:00",
      "media_type": "REELS",
      "latest": {
-      "at": "2026-12-07T19:26:03.114403-05:00",
+      "at": "2026-12-07T22:27:16.463135-05:00",
       "reach": 137,
       "views": 218,
       "likes": 14,
@@ -24354,6 +24378,18 @@
        "follows": null,
        "profile_visits": null,
        "link_clicks": null
+      },
+      {
+       "at": "2026-12-07T22:27:16.463135-05:00",
+       "reach": 137,
+       "views": 218,
+       "likes": 14,
+       "comments": 0,
+       "saves": 0,
+       "shares": 1,
+       "follows": null,
+       "profile_visits": null,
+       "link_clicks": null
       }
      ]
     }
@@ -24457,7 +24493,7 @@
      "published_at": "2026-09-20T14:31:53-05:00",
      "media_type": "FEED",
      "latest": {
-      "at": "2026-12-07T19:26:06.885847-05:00",
+      "at": "2026-12-07T22:27:27.219033-05:00",
       "reach": 73,
       "views": 127,
       "likes": 8,
@@ -31884,6 +31920,18 @@
        "follows": 0,
        "profile_visits": 0,
        "link_clicks": null
+      },
+      {
+       "at": "2026-12-07T22:27:27.219033-05:00",
+       "reach": 73,
+       "views": 127,
+       "likes": 8,
+       "comments": 2,
+       "saves": 0,
+       "shares": 0,
+       "follows": 0,
+       "profile_visits": 0,
+       "link_clicks": null
       }
      ]
     }
@@ -31941,7 +31989,7 @@
      "published_at": "2026-09-20T14:32:56-05:00",
      "media_type": "FEED",
      "latest": {
-      "at": "2026-12-07T19:26:15.141461-05:00",
+      "at": "2026-12-07T22:27:32.394993-05:00",
       "reach": 48,
       "views": 101,
       "likes": 7,
@@ -39368,6 +39416,18 @@
        "follows": 0,
        "profile_visits": 1,
        "link_clicks": null
+      },
+      {
+       "at": "2026-12-07T22:27:32.394993-05:00",
+       "reach": 48,
+       "views": 101,
+       "likes": 7,
+       "comments": 0,
+       "saves": 1,
+       "shares": 0,
+       "follows": 0,
+       "profile_visits": 1,
+       "link_clicks": null
       }
      ]
     }
@@ -39425,7 +39485,7 @@
      "published_at": "2026-09-20T14:33:08-05:00",
      "media_type": "FEED",
      "latest": {
-      "at": "2026-12-07T19:25:44.716291-05:00",
+      "at": "2026-12-07T22:27:05.821895-05:00",
       "reach": 53,
       "views": 97,
       "likes": 8,
@@ -46840,6 +46900,18 @@
        "follows": 0,
        "profile_visits": 0,
        "link_clicks": null
+      },
+      {
+       "at": "2026-12-07T22:27:05.821895-05:00",
+       "reach": 53,
+       "views": 97,
+       "likes": 8,
+       "comments": 0,
+       "saves": 0,
+       "shares": 0,
+       "follows": 0,
+       "profile_visits": 0,
+       "link_clicks": null
       }
      ]
     }
@@ -46943,7 +47015,7 @@
      "published_at": "2026-09-19T18:39:59-05:00",
      "media_type": "FEED",
      "latest": {
-      "at": "2026-12-07T19:26:08.337236-05:00",
+      "at": "2026-12-07T22:27:21.200004-05:00",
       "reach": 292,
       "views": 472,
       "likes": 13,
@@ -54454,6 +54526,18 @@
        "follows": 1,
        "profile_visits": 4,
        "link_clicks": null
+      },
+      {
+       "at": "2026-12-07T22:27:21.200004-05:00",
+       "reach": 292,
+       "views": 472,
+       "likes": 13,
+       "comments": 1,
+       "saves": 0,
+       "shares": 3,
+       "follows": 1,
+       "profile_visits": 4,
+       "link_clicks": null
       }
      ]
     }
@@ -57859,6 +57943,10 @@
    {
     "at": "2026-12-07T19:25:30.246916-05:00",
     "followers": 265
+   },
+   {
+    "at": "2026-12-07T22:26:43.354643-05:00",
+    "followers": 265
    }
   ],
   "facebook": [
@@ -60384,6 +60472,10 @@
    },
    {
     "at": "2026-12-07T19:25:30.770736-05:00",
+    "followers": 29
+   },
+   {
+    "at": "2026-12-07T22:26:43.840324-05:00",
     "followers": 29
    }
   ]
